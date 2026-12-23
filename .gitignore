@@ -1,0 +1,5 @@
+*.csv
+*report*.docx
+*report*.md
+*report*.pdf
+.ipynb_checkpoints/
