@@ -8,7 +8,7 @@ The [six charts](figures/) show annual counts, topic shares and how often topics
 
 ## Run the analysis
 
-1. Download version 1 of [Shanti Brodnick’s Women’s Health PubMed dataset](https://www.kaggle.com/datasets/shanti33/womens-health-pubmed-dataset-1786-2026). Extract `key_pubmed.csv` beside the notebook. The CSV is about 3.4 GB and pandas loads it into memory.
+1. Download version 1 of [Shanti Brodnick's Women's Health PubMed dataset](https://www.kaggle.com/datasets/shanti33/womens-health-pubmed-dataset-1786-2026). Alternatively, download `key_pubmed.csv.gz` from this repository, where it is stored using Git LFS. Extract `key_pubmed.csv` beside the notebook. The uncompressed CSV is approximately 3.4 GB.
 2. From the project folder, run the following commands in a Python environment.
 
    ```sh
